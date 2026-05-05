@@ -51,7 +51,7 @@ Firebase **Firestore** provides free cloud database for your gallery:
 2. Click **Get started**
 3. Under **Sign-in method** tab, click **Google**
 4. Toggle **Enable**
-5. Add support email: `imee.isanan143@gmail.com`
+5. Add support email: `imeeisanan143@gmail.com`
 6. Click **Save**
 
 ## Step 4: Get Config Values
@@ -95,7 +95,7 @@ service cloud.firestore {
       
       // Only imee.isanan143@gmail.com can write
       allow write: if request.auth != null && 
-                     request.auth.token.email == 'imee.isanan143@gmail.com';
+                     request.auth.token.email == 'imeeisanan143@gmail.com';
     }
   }
 }
@@ -117,7 +117,7 @@ Click **Publish**.
 
 ## Admin Access
 
-**Authorized email only:** `imee.isanan143@gmail.com`
+**Authorized email only:** `imeeisanan143@gmail.com`
 
 The admin panel (`admin.html`) now requires Google Sign-In. If someone tries to sign in with a different Gmail, they'll see:
 > "Access denied. Email [their-email] is not authorized."

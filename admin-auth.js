@@ -1,7 +1,7 @@
 /**
  * Admin Authentication Module
  * Google Sign-In with email restriction
- * Only imee.isanan143@gmail.com can access
+ * Only imeeisanan143@gmail.com can access
  */
 
 const ALLOWED_EMAIL = 'imeeisanan143@gmail.com';

@@ -164,7 +164,7 @@ class GalleryManagerFirestore {
             this.showToast('Please sign in first', 'error');
             return;
         }
-        if (user.email !== 'imee.isanan143@gmail.com') {
+        if (user.email !== 'imeeisanan143@gmail.com') {
             this.showToast('Not authorized to save artworks', 'error');
             return;
         }
@@ -252,7 +252,7 @@ class GalleryManagerFirestore {
             this.showToast('Please sign in first', 'error');
             return;
         }
-        if (user.email !== 'imee.isanan143@gmail.com') {
+        if (user.email !== 'imeeisanan143@gmail.com') {
             this.showToast('Not authorized to delete artworks', 'error');
             return;
         }
