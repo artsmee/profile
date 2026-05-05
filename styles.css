@@ -846,6 +846,63 @@ a:hover {
     color: var(--text-dark);
 }
 
+/* New Contact Card Style */
+.contact-card {
+    background: var(--white);
+    padding: 2rem 1.5rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px var(--shadow);
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 2px solid transparent;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(233, 30, 99, 0.15);
+    border-color: var(--light-pink);
+}
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--light-pink) 0%, var(--soft-pink) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+}
+
+.contact-icon i {
+    font-size: 1.5rem;
+    color: var(--dark-pink);
+}
+
+.contact-card h5 {
+    color: var(--dark-pink);
+    margin-bottom: 0.75rem;
+    font-size: 1.1rem;
+}
+
+.contact-card p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+}
+
+.contact-card a {
+    color: var(--primary-pink);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: var(--dark-pink);
+    text-decoration: underline;
+}
+
 /* ========================================
    Footer
    ======================================== */
