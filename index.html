@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imee Isanan - Artist Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/logo/logo-trans.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo/logo-trans.png" alt="ArtSmee" height="40" style="object-fit: contain;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="tulip-pattern"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <img src="images/logo/logo-trans.png" alt="ArtSmee" class="hero-logo mb-3" style="max-width: 200px; height: auto;">
+                    <h1 class="display-3 fw-bold">Imee Isanan</h1>
+                    <p class="lead">Visual Artist from Samar</p>
+                    <p class="hero-subtitle">Creating beauty through colors and imagination</p>
+                    <a href="#gallery" class="btn btn-primary btn-lg mt-3">View My Works</a>
+                </div>
+                <div class="col-lg-6 hero-image">
+                    <div class="profile-image-container">
+                        <img src="images/profile/profile.jpg" alt="Imee Isanan - Visual Artist" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="about-image">
+                        <div class="image-frame">
+                            <img src="images/profile/profile.jpg" alt="Imee Isanan - About" class="about-profile-image">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="tulip-divider">🌷 🌷 🌷</div>
+                    <p class="about-text">
+                        Hello! I'm <strong>Imee Isanan</strong>, born on August 20, 2004. I am a passionate visual artist 
+                        from <strong>Brgy. Tinaugan, Zumarraga, Samar</strong>.
+                    </p>
+                    <p class="about-text">
+                        Art has always been my way of expressing emotions and capturing the beauty of life. 
+                        Inspired by the natural beauty of my hometown and the delicate charm of tulips, 
+                        my work explores various mediums and styles.
+                    </p>
+                    <div class="artist-info mt-4">
+                        <div class="info-item">
+                            <span class="info-label"><i class="fas fa-birthday-cake"></i> Birth Date:</span>
+                            <span class="info-value">August 20, 2004</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location:</span>
+                            <span class="info-value">Brgy. Tinaugan, Zumarraga, Samar</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fas fa-paint-brush"></i> Specialization:</span>
+                            <span class="info-value">Visual Arts, Mixed Media</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Art Gallery</h2>
+            <div class="tulip-divider text-center">🌷 🌷 🌷</div>
+            
+            <!-- Gallery Tabs -->
+            <ul class="nav nav-pills justify-content-center mb-5" id="galleryTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="all-tab" data-bs-toggle="pill" data-bs-target="#all" type="button">All Works</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="paintings-tab" data-bs-toggle="pill" data-bs-target="#paintings" type="button">Paintings</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="sketches-tab" data-bs-toggle="pill" data-bs-target="#sketches" type="button">Sketches</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="digital-tab" data-bs-toggle="pill" data-bs-target="#digital" type="button">Digital Art</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="mixed-tab" data-bs-toggle="pill" data-bs-target="#mixed" type="button">Mixed Media</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content - Dynamic Gallery Target -->
+            <div class="tab-content" id="galleryTabContent" data-dynamic-gallery="true">
+                
+                <!-- All Works Tab -->
+                <div class="tab-pane fade show active" id="all" role="tabpanel">
+                    <div class="carousel-container">
+                        <div id="carouselAll" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder painting">
+                                            <i class="fas fa-image"></i>
+                                            <span>Tulip Dreams - Oil Painting</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder sketch">
+                                            <i class="fas fa-pencil-alt"></i>
+                                            <span>Samar Sunset - Charcoal Sketch</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder digital">
+                                            <i class="fas fa-laptop"></i>
+                                            <span>Pink Horizons - Digital Art</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder mixed">
+                                            <i class="fas fa-layer-group"></i>
+                                            <span>Blooming Hope - Mixed Media</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselAll" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselAll" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                        <div class="thumbnail-nav" id="thumbnailsAll">
+                            <div class="thumb-item active" data-slide="0">
+                                <div class="thumb-placeholder painting"><i class="fas fa-image"></i></div>
+                                <span>Tulip Dreams</span>
+                            </div>
+                            <div class="thumb-item" data-slide="1">
+                                <div class="thumb-placeholder sketch"><i class="fas fa-pencil-alt"></i></div>
+                                <span>Samar Sunset</span>
+                            </div>
+                            <div class="thumb-item" data-slide="2">
+                                <div class="thumb-placeholder digital"><i class="fas fa-laptop"></i></div>
+                                <span>Pink Horizons</span>
+                            </div>
+                            <div class="thumb-item" data-slide="3">
+                                <div class="thumb-placeholder mixed"><i class="fas fa-layer-group"></i></div>
+                                <span>Blooming Hope</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paintings Tab -->
+                <div class="tab-pane fade" id="paintings" role="tabpanel">
+                    <div class="carousel-container">
+                        <div id="carouselPaintings" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder painting">
+                                            <i class="fas fa-image"></i>
+                                            <span>Tulip Dreams - Oil on Canvas</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder painting">
+                                            <i class="fas fa-image"></i>
+                                            <span>Pink Garden - Acrylic Painting</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder painting">
+                                            <i class="fas fa-image"></i>
+                                            <span>Samar Coast - Watercolor</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselPaintings" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselPaintings" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                        <div class="thumbnail-nav" id="thumbnailsPaintings">
+                            <div class="thumb-item active" data-slide="0">
+                                <div class="thumb-placeholder painting"><i class="fas fa-image"></i></div>
+                                <span>Tulip Dreams</span>
+                            </div>
+                            <div class="thumb-item" data-slide="1">
+                                <div class="thumb-placeholder painting"><i class="fas fa-image"></i></div>
+                                <span>Pink Garden</span>
+                            </div>
+                            <div class="thumb-item" data-slide="2">
+                                <div class="thumb-placeholder painting"><i class="fas fa-image"></i></div>
+                                <span>Samar Coast</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sketches Tab -->
+                <div class="tab-pane fade" id="sketches" role="tabpanel">
+                    <div class="carousel-container">
+                        <div id="carouselSketches" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder sketch">
+                                            <i class="fas fa-pencil-alt"></i>
+                                            <span>Samar Sunset - Charcoal</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder sketch">
+                                            <i class="fas fa-pencil-alt"></i>
+                                            <span>Tulip Study - Graphite</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder sketch">
+                                            <i class="fas fa-pencil-alt"></i>
+                                            <span>Portrait Series - Pencil</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselSketches" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselSketches" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                        <div class="thumbnail-nav" id="thumbnailsSketches">
+                            <div class="thumb-item active" data-slide="0">
+                                <div class="thumb-placeholder sketch"><i class="fas fa-pencil-alt"></i></div>
+                                <span>Samar Sunset</span>
+                            </div>
+                            <div class="thumb-item" data-slide="1">
+                                <div class="thumb-placeholder sketch"><i class="fas fa-pencil-alt"></i></div>
+                                <span>Tulip Study</span>
+                            </div>
+                            <div class="thumb-item" data-slide="2">
+                                <div class="thumb-placeholder sketch"><i class="fas fa-pencil-alt"></i></div>
+                                <span>Portrait Series</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Art Tab -->
+                <div class="tab-pane fade" id="digital" role="tabpanel">
+                    <div class="carousel-container">
+                        <div id="carouselDigital" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder digital">
+                                            <i class="fas fa-laptop"></i>
+                                            <span>Pink Horizons - Digital Painting</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder digital">
+                                            <i class="fas fa-laptop"></i>
+                                            <span>Abstract Florals - Procreate</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder digital">
+                                            <i class="fas fa-laptop"></i>
+                                            <span>Dreamscape - Photoshop</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselDigital" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselDigital" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                        <div class="thumbnail-nav" id="thumbnailsDigital">
+                            <div class="thumb-item active" data-slide="0">
+                                <div class="thumb-placeholder digital"><i class="fas fa-laptop"></i></div>
+                                <span>Pink Horizons</span>
+                            </div>
+                            <div class="thumb-item" data-slide="1">
+                                <div class="thumb-placeholder digital"><i class="fas fa-laptop"></i></div>
+                                <span>Abstract Florals</span>
+                            </div>
+                            <div class="thumb-item" data-slide="2">
+                                <div class="thumb-placeholder digital"><i class="fas fa-laptop"></i></div>
+                                <span>Dreamscape</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mixed Media Tab -->
+                <div class="tab-pane fade" id="mixed" role="tabpanel">
+                    <div class="carousel-container">
+                        <div id="carouselMixed" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder mixed">
+                                            <i class="fas fa-layer-group"></i>
+                                            <span>Blooming Hope - Collage</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder mixed">
+                                            <i class="fas fa-layer-group"></i>
+                                            <span>Textured Dreams - Acrylic & Paper</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="artwork-display">
+                                        <div class="artwork-placeholder mixed">
+                                            <i class="fas fa-layer-group"></i>
+                                            <span>Nature's Blend - Multi-medium</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselMixed" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselMixed" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                        <div class="thumbnail-nav" id="thumbnailsMixed">
+                            <div class="thumb-item active" data-slide="0">
+                                <div class="thumb-placeholder mixed"><i class="fas fa-layer-group"></i></div>
+                                <span>Blooming Hope</span>
+                            </div>
+                            <div class="thumb-item" data-slide="1">
+                                <div class="thumb-placeholder mixed"><i class="fas fa-layer-group"></i></div>
+                                <span>Textured Dreams</span>
+                            </div>
+                            <div class="thumb-item" data-slide="2">
+                                <div class="thumb-placeholder mixed"><i class="fas fa-layer-group"></i></div>
+                                <span>Nature's Blend</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Mediums Section -->
+    <section class="mediums-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Art Mediums</h2>
+            <div class="tulip-divider text-center">🌷 🌷 🌷</div>
+            <div class="row mt-5">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="medium-card">
+                        <div class="medium-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <h4>Paintings</h4>
+                        <p>Oil, acrylic, and watercolor paintings exploring nature, florals, and landscapes.</p>
+                        <ul class="medium-list">
+                            <li>Oil on Canvas</li>
+                            <li>Acrylic Painting</li>
+                            <li>Watercolor</li>
+                            <li>Gouache</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="medium-card">
+                        <div class="medium-icon">
+                            <i class="fas fa-pencil-alt"></i>
+                        </div>
+                        <h4>Sketches</h4>
+                        <p>Traditional drawings using various dry and wet drawing mediums.</p>
+                        <ul class="medium-list">
+                            <li>Charcoal</li>
+                            <li>Graphite Pencil</li>
+                            <li>Colored Pencil</li>
+                            <li>Ink Drawings</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="medium-card">
+                        <div class="medium-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h4>Digital Art</h4>
+                        <p>Digital illustrations and paintings created using modern tools.</p>
+                        <ul class="medium-list">
+                            <li>Digital Painting</li>
+                            <li>Vector Art</li>
+                            <li>Photo Manipulation</li>
+                            <li>Digital Illustration</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="medium-card">
+                        <div class="medium-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h4>Mixed Media</h4>
+                        <p>Experimental works combining various materials and techniques.</p>
+                        <ul class="medium-list">
+                            <li>Collage</li>
+                            <li>Texture Art</li>
+                            <li>Mixed Materials</li>
+                            <li>Assemblage</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title text-center">Get In Touch</h2>
+                    <div class="tulip-divider text-center">🌷 🌷 🌷</div>
+                    <div class="contact-info text-center mt-4">
+                        <p class="mb-4">Interested in my work? Let's connect!</p>
+                        <div class="row">
+                            <div class="col-md-6 col-lg-3 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <p>Brgy. Tinaugan<br>Zumarraga, Samar</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <p>imeeisanan143@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone"></i>
+                                    <p>09305822312</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3 mb-3">
+                                <div class="contact-item">
+                                    <i class="fab fa-facebook"></i>
+                                    <p><a href="https://www.facebook.com/artsmee20" target="_blank">/artsmee20</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Imee Isanan. All rights reserved.
+                        <span class="admin-link">·
+                            <a href="admin.html" title="Manage Gallery (Ctrl+Shift+M)">
+                                <i class="fas fa-cog fa-xs"></i>
+                            </a>
+                        </span>
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/artsmee20" target="_blank"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="tulip-footer text-center mt-3">
+                <span>🌷 Made with love and creativity 🌷</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Firebase SDK (Firestore only - Storage requires paid plan) -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
