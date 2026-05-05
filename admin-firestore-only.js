@@ -160,12 +160,15 @@ class GalleryManagerFirestore {
     async saveArtwork() {
         // Check authentication
         const user = firebase.auth().currentUser;
+        console.log('Debug - Current user:', user?.email);
+        console.log('Debug - Expected:', 'imeeisanan143@gmail.com');
         if (!user) {
             this.showToast('Please sign in first', 'error');
             return;
         }
         if (user.email !== 'imeeisanan143@gmail.com') {
-            this.showToast('Not authorized to save artworks', 'error');
+            this.showToast(`Not authorized. Logged in as: ${user.email}`, 'error');
+            console.error('Email mismatch:', user.email, '!==', 'imeeisanan143@gmail.com');
             return;
         }
 

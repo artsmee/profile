@@ -359,6 +359,101 @@ a:hover {
 }
 
 /* ========================================
+   Services Section
+   ======================================== */
+.services-section {
+    background: linear-gradient(180deg, var(--cream) 0%, var(--soft-pink) 100%);
+}
+
+.service-sample-card {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.service-sample-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(233, 30, 99, 0.15);
+}
+
+.service-image-wrapper {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--light-pink) 0%, var(--soft-pink) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 2rem;
+    color: var(--dark-pink);
+}
+
+.service-info-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--soft-pink);
+}
+
+.service-item:last-child {
+    border-bottom: none;
+}
+
+.service-number {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--primary-pink) 0%, var(--dark-pink) 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.process-step {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+    position: relative;
+}
+
+.process-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 35px;
+    width: 2px;
+    height: calc(100% - 20px);
+    background: var(--soft-pink);
+}
+
+.process-dot {
+    width: 18px;
+    height: 18px;
+    background: var(--primary-pink);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 5px;
+    border: 3px solid white;
+    box-shadow: 0 0 0 2px var(--primary-pink);
+}
+
+/* ========================================
    Gallery Section
    ======================================== */
 .gallery-section {
